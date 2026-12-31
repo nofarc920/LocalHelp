@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1010127225359",
+    "project_id": "localhelp-436f5",
+    "storage_bucket": "localhelp-436f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1010127225359:android:45407ee4ca731f5988197a",
+        "android_client_info": {
+          "package_name": "com.nofar.localhelp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3233OdqVhxni6x_ibS-NqZnYbubPx7AA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
